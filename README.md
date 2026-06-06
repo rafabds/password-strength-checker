@@ -146,7 +146,7 @@ The default length is `16`. The minimum length is `8`.
 ## Online Tools
 
 Password Generator:
-https://utinix.com/pt/gerador-senhas
+https://utinix.com/pt/gerar-senha
 
 Password Strength Checker:
 https://utinix.com/pt/forca-da-senha
